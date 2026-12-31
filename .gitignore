@@ -1,0 +1,7 @@
+client_secret.json
+data/
+recaps/
+output/
+__pycache__/
+*.pyc
+.daily-planner/
